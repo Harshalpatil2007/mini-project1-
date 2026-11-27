@@ -1,0 +1,6 @@
+{
+  "name": "Smart Waste Management System",
+  "description": "Web-based platform for AI-assisted waste classification, scheduled waste collection requests, recycling analytics, and municipal administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
